@@ -1,0 +1,316 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Battle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Battle.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Monster.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Monster.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\AlchemyWorkshop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\AlchemyWorkshop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Monster.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Monster.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\AlchemyWorkshop.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\AlchemyWorkshop.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Warrior.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Warrior.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Magician.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Magician.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Battle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Battle.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Magician.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Magician.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Archer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Archer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Thief.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Thief.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Thief.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Thief.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Archer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Archer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Warrior.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D6F67C9E-29C7-45AF-84BC-FEA9E4928A0C}|TextRPG\\TextRPG.vcxproj|solutionrelative:TextRPG\\Warrior.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 210,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AlchemyWorkshop.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\AlchemyWorkshop.h",
+              "RelativeDocumentMoniker": "TextRPG\\AlchemyWorkshop.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\AlchemyWorkshop.h",
+              "RelativeToolTip": "TextRPG\\AlchemyWorkshop.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T03:04:23.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Item.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Item.h",
+              "RelativeDocumentMoniker": "TextRPG\\Item.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Item.h",
+              "RelativeToolTip": "TextRPG\\Item.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T02:50:58.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Battle.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Battle.h",
+              "RelativeDocumentMoniker": "TextRPG\\Battle.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Battle.h",
+              "RelativeToolTip": "TextRPG\\Battle.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T02:03:36.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Monster.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Monster.h",
+              "RelativeDocumentMoniker": "TextRPG\\Monster.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Monster.h",
+              "RelativeToolTip": "TextRPG\\Monster.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T01:15:01.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Player.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Player.h",
+              "RelativeDocumentMoniker": "TextRPG\\Player.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Player.h",
+              "RelativeToolTip": "TextRPG\\Player.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T00:37:15.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Warrior.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Warrior.h",
+              "RelativeDocumentMoniker": "TextRPG\\Warrior.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Warrior.h",
+              "RelativeToolTip": "TextRPG\\Warrior.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T01:28:26.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Magician.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Magician.h",
+              "RelativeDocumentMoniker": "TextRPG\\Magician.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Magician.h",
+              "RelativeToolTip": "TextRPG\\Magician.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T02:00:20.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Thief.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Thief.h",
+              "RelativeDocumentMoniker": "TextRPG\\Thief.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Thief.h",
+              "RelativeToolTip": "TextRPG\\Thief.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T02:00:12.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Archer.h",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Archer.h",
+              "RelativeDocumentMoniker": "TextRPG\\Archer.h",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Archer.h",
+              "RelativeToolTip": "TextRPG\\Archer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-05-19T02:00:06.449Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 190,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlchemyWorkshop.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\AlchemyWorkshop.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\AlchemyWorkshop.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\AlchemyWorkshop.cpp",
+              "RelativeToolTip": "TextRPG\\AlchemyWorkshop.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T03:04:33.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Main.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\Main.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Main.cpp",
+              "RelativeToolTip": "TextRPG\\Main.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-06T07:26:17.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Battle.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Battle.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\Battle.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Battle.cpp",
+              "RelativeToolTip": "TextRPG\\Battle.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T02:03:58.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Warrior.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Warrior.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\Warrior.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Warrior.cpp",
+              "RelativeToolTip": "TextRPG\\Warrior.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T01:28:46.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Magician.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Magician.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\Magician.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Magician.cpp",
+              "RelativeToolTip": "TextRPG\\Magician.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T02:00:19.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Thief.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Thief.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\Thief.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Thief.cpp",
+              "RelativeToolTip": "TextRPG\\Thief.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T02:00:12.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Archer.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Archer.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\Archer.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Archer.cpp",
+              "RelativeToolTip": "TextRPG\\Archer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T02:00:03.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Monster.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Monster.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\Monster.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Monster.cpp",
+              "RelativeToolTip": "TextRPG\\Monster.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T01:15:51.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Player.cpp",
+              "RelativeDocumentMoniker": "TextRPG\\Player.cpp",
+              "ToolTip": "C:\\Users\\hoclo\\Desktop\\C\\TextRPG\\TextRPG\\Player.cpp",
+              "RelativeToolTip": "TextRPG\\Player.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-05-19T00:53:29.467Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
